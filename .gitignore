@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Local scratch / temporary notes
+*.tmp
+*.bak
+*.orig
+
+# Windows thumbnail cache
+ehthumbs.db
+ehthumbs_vista.db
