@@ -25,3 +25,6 @@ __pycache__/
 # Windows thumbnail cache
 ehthumbs.db
 ehthumbs_vista.db
+
+# Versioned backups from editing sessions
+*.bak.*
