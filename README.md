@@ -96,13 +96,6 @@ ncre-python-guide/
 
 ---
 
-## 🤝 致谢
-
-- 整理者：[BUZAI946](https://github.com/BUZAI946)
-- 基于：本人 89 页手写笔记（2026 年备考过程整理）
-- 测试环境：Python 3.13.12 (managed) · Edge 浏览器
-- 鸣谢：所有开源贡献者
-
 ## 📜 License
 
 本项目采用**代码与内容分离的双许可**：
@@ -111,6 +104,13 @@ ncre-python-guide/
 | :--- | :--- |
 | **代码**：脚本、样式、构建工具、配置文件 | [MIT](./LICENSE) |
 | **讲解文字与内容**：正文、题面、解析、说明文档 | [CC BY-NC-SA 4.0](./LICENSE-CONTENT.md) |
+
+## 🤝 致谢
+
+- 整理者：[BUZAI946](https://github.com/BUZAI946)
+- 基于：本人 89 页手写笔记（2026 年备考过程整理）
+- 测试环境：Python 3.13.12 (managed) · Edge 浏览器
+- 鸣谢：所有开源贡献者
 
 ---
 
