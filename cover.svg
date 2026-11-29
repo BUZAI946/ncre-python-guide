@@ -19,7 +19,9 @@
   <text x="100" y="305" fill="#F2ECE1" font-size="76" font-weight="700" letter-spacing="8">上岸指南</text>
 
   <!-- 副标题 -->
-  <text x="100" y="365" fill="#D9695A" font-size="22" font-weight="600" letter-spacing="3">精编版 · 12 章 · 348 题 · 15 套卷 · 含 5 套真题</text>
+  <!-- 数字用 Times New Roman（lining figures）：Georgia 是 old-style figures，
+       3 往下伸、8 往上伸，与 1/2 视觉高度不齐。中文由 Songti 回退渲染。 -->
+  <text x="100" y="365" fill="#D9695A" font-size="22" font-weight="600" letter-spacing="3" font-family="'Times New Roman', 'Songti SC', 'Source Han Serif SC', Georgia, serif">精编版 · 12 章 · 348 题 · 15 套卷 · 含 5 套真题</text>
 
   <!-- 右侧：v1.1 / 2026 出版感 -->
   <g transform="translate(1100,80)" text-anchor="end">
