@@ -12,7 +12,7 @@
   <g transform="translate(80,80)" fill="#C0503F"><polygon points="0,-7 7,0 0,7 -7,0"/></g>
 
   <!-- 顶部小标签 -->
-  <text x="100" y="125" fill="#8B8172" font-size="13" letter-spacing="6" font-weight="700">NCRE · PYTHON · LEVEL 2</text>
+  <text x="100" y="125" fill="#8B8172" font-size="13" letter-spacing="6" font-weight="700" font-family="'Times New Roman', 'Songti SC', 'Source Han Serif SC', Georgia, serif">NCRE · PYTHON · LEVEL 2</text>
 
   <!-- 中文大标题（2 行） -->
   <text x="100" y="220" fill="#F2ECE1" font-size="76" font-weight="700" letter-spacing="4">二级 Python</text>
@@ -26,9 +26,9 @@
   <!-- 右侧：v1.1 / 2026 出版感 -->
   <g transform="translate(1100,80)" text-anchor="end">
     <text x="0" y="0" fill="#8B8172" font-size="13" letter-spacing="3" font-weight="700">VOLUME I</text>
-    <text x="0" y="22" fill="#BDB2A1" font-size="13" letter-spacing="2">PYTHON 3.13.12 · BUILD 2026</text>
+    <text x="0" y="22" fill="#BDB2A1" font-size="13" letter-spacing="2" font-family="'Times New Roman', 'Songti SC', 'Source Han Serif SC', Georgia, serif">PYTHON 3.13.12 · BUILD 2026</text>
     <line x1="-180" y1="38" x2="0" y2="38" stroke="#BDB2A1" stroke-width="0.5" opacity="0.4"/>
-    <text x="0" y="58" fill="#F2ECE1" font-size="13" font-weight="700" letter-spacing="2">v1.1</text>
+    <text x="0" y="58" fill="#F2ECE1" font-size="13" font-weight="700" letter-spacing="2" font-family="'Times New Roman', 'Songti SC', 'Source Han Serif SC', Georgia, serif">v1.1</text>
   </g>
 
   <!-- 中部分隔线 -->
@@ -40,7 +40,7 @@
   <g font-family="Georgia, serif">
     <!-- 12 章 -->
     <text x="125" y="490" fill="#F2ECE1" font-size="64" font-weight="700" font-family="'Times New Roman', Georgia, serif">12</text>
-    <text x="125" y="520" fill="#8B8172" font-size="14" letter-spacing="3" font-weight="600">章 · 精编</text>
+    <text x="125" y="520" fill="#8B8172" font-size="14" letter-spacing="3" font-weight="600" font-family="'Times New Roman', 'Songti SC', 'Source Han Serif SC', Georgia, serif">章 · 精编</text>
 
     <!-- 168 基础题 -->
     <text x="345" y="490" fill="#F2ECE1" font-size="64" font-weight="700" font-family="'Times New Roman', Georgia, serif">168</text>
@@ -52,11 +52,11 @@
 
     <!-- 15 套卷 -->
     <text x="940" y="490" fill="#D9695A" font-size="64" font-weight="700" font-family="'Times New Roman', Georgia, serif">15</text>
-    <text x="940" y="520" fill="#8B8172" font-size="14" letter-spacing="3" font-weight="600">套卷 · 10 模拟 + 5 真题</text>
+    <text x="940" y="520" fill="#8B8172" font-size="14" letter-spacing="3" font-weight="600" font-family="'Times New Roman', 'Songti SC', 'Source Han Serif SC', Georgia, serif">套卷 · 10 模拟 + 5 真题</text>
   </g>
 
   <!-- 底部一行小字 -->
-  <text x="600" y="540" fill="#5E574C" font-size="13" letter-spacing="2" text-anchor="middle">
+  <text x="600" y="540" fill="#5E574C" font-size="13" letter-spacing="2" text-anchor="middle" font-family="'Times New Roman', 'Songti SC', 'Source Han Serif SC', Georgia, serif">
     单文件离线可用 · 全文搜索 · 章节色 · 进度勾选 · 移动端响应 · 348 题实战量
   </text>
 
