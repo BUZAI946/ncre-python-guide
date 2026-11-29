@@ -33,21 +33,23 @@
   <line x1="100" y1="410" x2="1100" y2="410" stroke="#BDB2A1" stroke-width="0.5" opacity="0.3"/>
 
   <!-- 四个数字亮点 -->
+  <!-- 数字使用 Times New Roman：Georgia 默认是 old-style figures，
+       3 有下伸部、6/8 有上伸部，四个数字视觉高度不齐 -->
   <g font-family="Georgia, serif">
     <!-- 12 章 -->
-    <text x="125" y="490" fill="#F2ECE1" font-size="64" font-weight="700">12</text>
+    <text x="125" y="490" fill="#F2ECE1" font-size="64" font-weight="700" font-family="'Times New Roman', Georgia, serif">12</text>
     <text x="125" y="520" fill="#8B8172" font-size="14" letter-spacing="3" font-weight="600">章 · 精编</text>
 
     <!-- 168 基础题 -->
-    <text x="345" y="490" fill="#F2ECE1" font-size="64" font-weight="700">168</text>
+    <text x="345" y="490" fill="#F2ECE1" font-size="64" font-weight="700" font-family="'Times New Roman', Georgia, serif">168</text>
     <text x="345" y="520" fill="#8B8172" font-size="14" letter-spacing="3" font-weight="600">基础题 · 即时批改</text>
 
     <!-- 30 编程题 -->
-    <text x="660" y="490" fill="#F2ECE1" font-size="64" font-weight="700">30</text>
+    <text x="660" y="490" fill="#F2ECE1" font-size="64" font-weight="700" font-family="'Times New Roman', Georgia, serif">30</text>
     <text x="660" y="520" fill="#8B8172" font-size="14" letter-spacing="3" font-weight="600">编程题 · 手敲实战</text>
 
     <!-- 15 套卷 -->
-    <text x="940" y="490" fill="#D9695A" font-size="64" font-weight="700">15</text>
+    <text x="940" y="490" fill="#D9695A" font-size="64" font-weight="700" font-family="'Times New Roman', Georgia, serif">15</text>
     <text x="940" y="520" fill="#8B8172" font-size="14" letter-spacing="3" font-weight="600">套卷 · 10 模拟 + 5 真题</text>
   </g>
 
