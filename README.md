@@ -1,7 +1,7 @@
 # 二级 Python 上岸指南
 
 <p align="center">
-  <img src="./cover.svg" alt="二级 Python 上岸指南 · 12 章 348 题" width="100%">
+  <img src="./cover.png" alt="二级 Python 上岸指南 · 12 章 348 题" width="100%">
 </p>
 （精编版）
 
