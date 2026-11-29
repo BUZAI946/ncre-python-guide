@@ -52,12 +52,12 @@
   </g>
 
   <!-- 底部一行小字 -->
-  <text x="600" y="545" fill="#5E574C" font-size="13" letter-spacing="2" text-anchor="middle">
+  <text x="600" y="540" fill="#5E574C" font-size="13" letter-spacing="2" text-anchor="middle">
     单文件离线可用 · 全文搜索 · 章节色 · 进度勾选 · 移动端响应 · 348 题实战量
   </text>
 
   <!-- 双平台地址：GitHub 主站 + GitCode 国内镜像 -->
-  <text x="600" y="566" fill="#8B8172" font-size="12" letter-spacing="1" text-anchor="middle" font-family="'Courier New', monospace">github.com/BUZAI946/ncre-python-guide   ·   gitcode.com/SUXI946/ncre-python-guide</text>
+  <text x="600" y="561" text-anchor="middle" font-size="12" letter-spacing="1"><tspan fill="#8B8172" font-family="'PingFang SC','Songti SC',serif">国内镜像</tspan><tspan fill="#5E574C" font-family="'Courier New', monospace" dx="8">gitcode.com/SUXI946/ncre-python-guide</tspan><tspan fill="#8B8172" font-family="'PingFang SC','Songti SC',serif" dx="22">国际镜像</tspan><tspan fill="#5E574C" font-family="'Courier New', monospace" dx="8">github.com/BUZAI946/ncre-python-guide</tspan></text>
 
   <!-- 右下角出版社风装饰 -->
   <g transform="translate(1080,540)">
