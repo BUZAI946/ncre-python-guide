@@ -78,7 +78,8 @@
 ```
 ncre-python-guide/
 ├── README.md            ← 你正在看
-├── LICENSE              ← MIT License
+├── LICENSE              ← 代码许可（MIT）
+├── LICENSE-CONTENT.md   ← 内容许可（CC BY-NC-SA 4.0）
 ├── cover.svg            ← 仓库封面 (1200×600)
 └── python-level2.html   ← 笔记本体（单文件、含全部内容）
 ```
@@ -104,7 +105,16 @@ ncre-python-guide/
 
 ## 📜 License
 
-本仓库代码和文本部分采用 [MIT License](./LICENSE) 开源。文档 / 笔记内容采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) —— **允许转载并注明出处，禁止商业用途**。
+本项目采用**代码与内容分离的双许可**：
+
+| 范围 | 许可 | 你可以做什么 |
+| :--- | :--- | :--- |
+| **代码**：脚本、样式、构建工具、配置文件 | [MIT](./LICENSE) | 自由使用、修改、分发、**商用**，保留版权声明即可 |
+| **讲解文字与内容**：正文、题面、解析、说明文档 | [CC BY-NC-SA 4.0](./LICENSE-CONTENT.md) | 可转载、节选、翻译、改编，**必须署名**、**禁止商用**、**相同方式共享** |
+
+> 一句话：**代码随便拿去改、拿去做项目、甚至商用**；**把讲解内容搬去卖课 / 收费社群 / 带广告变现，需要先联系作者授权**。
+
+许可全文：[`LICENSE`](./LICENSE)（MIT）· [`LICENSE-CONTENT.md`](./LICENSE-CONTENT.md)（CC BY-NC-SA 4.0）
 
 ---
 
